@@ -1,0 +1,30 @@
+.grandparent
+{
+    background-color: orange;
+    width:400px;
+    height: 400px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.parent
+{
+    background-color: green;
+    width:200px;
+    height: 200px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.child
+{
+    background-color: blueorange;
+    width:50px;
+    height: 50px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+}

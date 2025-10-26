@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box;
+    color: chocolate;
+}
+
+nav{
+    background-color: green;
+    color: white;
+    padding: 20px;
+    font-size: 50px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100px;
+    z-index: 100;
+}
+img
+{
+    height: 200px;
+    width: 200px;
+    position: relative;
+    left: 200px;
+}
+

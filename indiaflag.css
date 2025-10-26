@@ -1,0 +1,47 @@
+div
+{   border: 1px solid rgb(232, 221, 221);
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    width: 310px;
+    height:195px;
+    margin: 200px;
+    padding: 80px;
+    color: blue;
+    font-weight: bold;
+    font-size: 35px;
+    position: relative;
+    text-align: center;
+    
+    
+    
+    
+}
+div::after,div::before
+{
+    content: "";
+    border: 2px solid white;
+    height: 70px;
+    width: 305px;
+    display: block;
+    margin: 20px;
+    position: absolute;
+}
+div::before
+{   content: "";
+    left: -20px;
+    bottom: 115px;
+    border: 2px solid darkorange;
+    background-color: darkorange;
+
+}
+div::after
+{   content: "";
+    top:110px;
+    left: -20px;
+    border: 2px solid rgb(13, 180, 13);
+    border-left: 10;
+    border-top: 20;
+    display: block;
+    background-color: rgb(13, 180, 13);
+}

@@ -1,0 +1,65 @@
+*
+{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+    color: white;
+    word-spacing: 3px;
+    letter-spacing: 1px;
+    
+    
+    
+}
+
+body
+{
+    position: relative;
+    background-image: url("https://as1.ftcdn.net/v2/jpg/02/91/81/20/1000_F_291812089_cwyYm4eRFVGdMi32EjSz1y5QUwXS6fhY.jpg" );
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+
+
+}
+h1
+{
+    line-height: 60px;
+    word-spacing: 2px;
+}
+
+
+div{
+    border:2px solid rgba(65, 64, 64, 0.112);
+    border-top: 2px double green;
+    position: absolute;
+    top:350px;
+    right:100px;
+    left: 90px;
+    background-color: rgba(17, 16, 16, 0.723);
+    padding: 10px;
+    font-family:Sylfaen;
+}
+
+
+button
+{   
+    margin-top: 20px;
+    width: 100px;
+    height: 30px;
+   
+    color: white;
+    border:2px solid green;
+    border-radius: 5px;
+    background-color: rgba(112,108,108,0.077);
+    text-align: center;
+
+   
+}
+button:hover
+{
+    cursor: pointer;
+    
+    background-color: green;
+}
+    

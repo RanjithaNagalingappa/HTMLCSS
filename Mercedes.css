@@ -1,0 +1,45 @@
+*
+{  
+    padding: 0;
+    margin: 30px;
+    box-sizing: border-box;
+    /* background-image:url("https://www.mercedes-benz.co.in/content/dam/retail/india/dreamdays_banner.jpg/1756814273488.jpg?im=Crop,rect=(5,0,3829,1702);Resize=(2730,1213)"); */
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+   
+    background-color: rgba(0, 0, 0, 0.363);
+    color: white;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+    
+
+}
+nav{
+    box-sizing: border-box;
+    background-color: black;
+    width:200px;
+    height: 100px;
+    z-index: 100;
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    
+    
+    
+
+}
+iframe{
+    width: 30px;
+    height: 30px;
+    background-color: black; 
+    border: none;
+}
+
+
+
+
+    
+   
+    

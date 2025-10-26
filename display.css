@@ -1,0 +1,15 @@
+h1,p
+{
+    background-color: red;
+    width: 150px;
+    height: 100px;
+    display: inline-block;
+}
+a
+{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    display: block;
+}
+    

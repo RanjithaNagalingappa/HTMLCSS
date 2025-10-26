@@ -1,0 +1,22 @@
+header,nav
+{
+  width:100px;
+  color:white;
+  font-size: 20px;
+  
+}
+header
+{
+  background-color: rgb(91, 15, 15);
+  position: fixed;
+  top:0px;
+  width:100%
+}
+nav
+{ 
+  background-color: rgb(40, 40, 159);
+  position: sticky;
+  top:30px;
+  width: 100%;
+  
+}
